@@ -225,5 +225,4 @@ A professional dark-themed web interface serves user queries with suggested ques
 
 ## 📄 License
 
-This project was developed as a Final Year Project at MNIT Jaipur.
-For academic and educational use.
+This project was developed as a open ended project in the 2nd year of BTECH by MNIT students.
