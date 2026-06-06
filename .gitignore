@@ -1,0 +1,10 @@
+venv/
+.env
+vectordb/
+combined_content.json
+__pycache__/
+*.pyc
+.DS_Store
+.streamlit/
+chat_history.json
+/tmp/.env
